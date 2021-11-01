@@ -1,7 +1,7 @@
 
 
 # Deploy Changes From the Shim to Staging
-## Commit to the canvas-lms Repo
+## Commit to the canvas-lms Repository
 ```
 cd canvas-lms
 git pull --recurse-submodules
@@ -15,7 +15,7 @@ git commit
 git push
 ```
 
-## Commit repo to the canvas docker
+## Commit Changes to the canvas-docker
 ```
 cd canvas-docker
 git submodule update --init
