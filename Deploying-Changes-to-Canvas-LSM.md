@@ -28,7 +28,7 @@ git add .
 git commit
 git push
 ```
-This can take about 20 minutes
+This can take about 20 minutes as docker images are being uploaded into Docker Hub
 
 
 
