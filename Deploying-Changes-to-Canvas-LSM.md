@@ -1,15 +1,34 @@
 
 
 # Deploy Changes From the Shim to Staging
-```cd canvas-lms
+## Commit to the canvas-lms Repo
+```
+cd canvas-lms
 git pull --recurse-submodules
 cd vendor
 git submodule update --init
 cd canvas_shim
 git checkout master
 cd canvas-lms/vendor
-git status
 git add .
-git status
+git commit
+git push
 ```
+
+## Commit repo to the canvas docker
+```
+cd canvas-docker
+git submodule update --init
+cd canvas-lms
+git checkout master
+git pull
+git log ## to confirm your commit is there
+cd canvas-docker
+git add .
+git commit
+git push
+```
+This can take about 20 minutes
+
+
 
