@@ -1,4 +1,4 @@
-Requirements:
+Requirements -
 
 # clone the canvas-docker repository recursively. This will include the sub-modules
 git clone --recursive git@github.com:StrongMind/canvas-docker.git
@@ -7,13 +7,13 @@ git clone --recursive git@github.com:StrongMind/canvas-docker.git
 sudo usermod -aG docker <user>
 
 
-Setup:
+Setup -
 
 # run the following commands within the canvas-docker directory
 make deps dev
 
 
-Running Environment:
+Running Environment -
 
 # start both the web and worker docker instances
 make dev-up
@@ -21,7 +21,7 @@ make dev-up
 # optional to follow logs of both containers
 make dev-logs
 
-Verifying:
+Verifying -
 
-#navigate to localhost website
+# navigate to localhost website
 https://localhost.com:3000
